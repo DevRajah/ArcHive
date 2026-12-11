@@ -4,7 +4,7 @@
 
 ArcHive automatically analyses software repositories and transforms raw engineering activity into meaningful intelligence.
 
-Instead of simply listing technologies, ArcHive explains **what a repository is**, **how it is architected**, **how it is evolving**, and **where engineering improvements can be made**.
+Instead of simply listing technologies, ArcHive explains **what a repository is**, **how it is architected**, **how it is evolving**, and **where engineering improvements can be made**. 
 
 ---
 
